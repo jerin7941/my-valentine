@@ -1,0 +1,36 @@
+PLEASE READ THIS TO GET YOUR GITHUB LINK 💌
+
+Since you want to use GitHub, here is the step-by-step guide to create your link manually (no coding tools required):
+
+1.  **Create a GitHub Account**:
+    - Go to https://github.com/
+    - Click "Sign up" if you don't have an account.
+
+2.  **Create a New Repository**:
+    - After logging in, click the "+" icon in the top-right corner and select "New repository".
+    - Repository name: `my-valentine` (or anything you like).
+    - Select **Public**.
+    - Scroll down and click **Create repository**.
+
+3.  **Upload Your Files**:
+    - You will see a "Quick setup" page. Look for the link that says "uploading an existing file". Click it.
+    - Open your folder on your computer: `c:\Users\jerin\OneDrive\Desktop\vs.HTML\love\website`
+    - Select ALL files and folders inside `website` (index.html, love.html, images, etc.) and DRAG them into the GitHub page.
+    - Wait for them to upload.
+    - In the "Commit changes" box at the bottom, just click the green **Commit changes** button.
+
+4.  **Turn on the Website (GitHub Pages)**:
+    - Click on **Settings** (top menu bar of your repository).
+    - On the left sidebar, click **Pages** (under the "Code and automation" section).
+    - Under "Build and deployment", look for "Branch".
+    - Change "None" to **main** (or **master**).
+    - Ensure the folder is set to **/(root)**.
+    - Click **Save**.
+
+5.  **Get Your Link**:
+    - Wait about 1-2 minutes.
+    - Refresh the Pages settings page.
+    - You will see a bar at the top saying "Your site is live at...".
+    - That link (e.g., `https://yourusername.github.io/my-valentine/`) is what you send to her!
+
+Good luck! 💘
